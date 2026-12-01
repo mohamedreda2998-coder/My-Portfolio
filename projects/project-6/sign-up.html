@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <h1 style="margin-left: 42%; text-decoration: underline; font-size: 50px;">sign-up</h1><br>
+    <!-- start form -->
+    <form action="sign-up.php" method="post" class="personal information">
+        <!-- start name -->
+        <div class="name"  style="margin-left: 400px;">
+        <label for="name"><h3>Full Name:</h3></label>
+        <input type="text" id="name" name="username" placeholder="Enter Your Full Name" required >
+        </div>
+        <!-- end name -->
+        <br>
+        <!-- start email -->
+        <div class="email"  style="margin-left: 400px;">
+        <label for="email"><h3> Email:</h3></label>
+        <input type="email" id="email" name="email" placeholder="example@gemail.com" required>
+        </div>
+        <!-- end email -->
+        <br>
+        <!-- start password -->
+        <div class="password"  style="margin-left: 400px;">
+        <label for="pass"><h3>Password:</h3></label>
+        <input type="password" id="pass" name="password" placeholder="Enter Your password" required>
+        </div>
+        <!-- end password -->
+        <br>
+        <!-- start confirm -->
+        <div class="confirm"  style="margin-left: 400px;">
+        <label for="confirm password"><h3>Confirm Password:</h3></label>
+        <input type="password" id="confirm password" name="confirm password" placeholder="confirm your password"  required >
+        </div>
+        <!-- end confirm -->
+        <br>
+        <!-- start date -->
+        <div class="date"  style="position: relative; left: 870px; bottom:400px;">
+        <label for="date"> <h3>Date Of Birth:</h3> </label>
+        <input type="date" id="date" name="date of birth" required>
+        </div>
+        <!-- end date -->
+        <br>
+        <!-- start type -->
+        <div class="type"  style="position: relative; left: 870px; bottom:390px;">
+        <label for="type"><h3>Type:</h3></label>
+        <label for="male"> Male </label>
+        <input type="radio" id="male" name="gender" required>
+        <label for="female"> Female </label>
+        <input type="radio" id="female" name="gender" required>
+        </div>
+        <!-- end type -->
+        <br>
+        <!-- start country -->
+        <div class="country"  style="position: relative; left: 870px; bottom:390px;">
+        <label for="country"><h3> Country: </h3></label>
+        <select id="country" name="country" required>
+            <option value="select your country"> select your country </option>
+               <option value="EGY"> Egypt </option>
+               <option value="syria"> Syria </option>
+               <option value="Turkiye"> Turkiye </option>
+               <option value="KSA"> Saudia Arabia</option>
+               <option value="USA"> Unaited State </option>
+               <option value="canada"> Canada </option>
+        </select>
+        </div>
+        <!-- end country -->
+        <br>
+        <!-- start level -->
+        <div class="level"  style="position: relative; left: 870px; bottom:393px;">
+        <label for="level"><h3> Level:</h3> </label>
+        <select id="level" name="level">
+            <option value="select your level">select your level</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option> 
+        </select>
+        </div>
+        <!-- end level -->
+        <br>
+        <!-- start identify -->
+        <div class="identify"  style="position: relative; left: 640px; bottom:350px;">
+        <label for="identify"><h3>identify:</h3></label>
+        <textarea id="identify" name="identify" placeholder="Tell Us About You ...." cols="25" rows="3"></textarea>
+        </div>
+        <!-- end identify -->
+        <br>
+        <!-- start button submit -->
+        <input type="submit" value="Submit Registration"  style="position: relative; left: 660px; bottom:330px; padding: 8px 10px;">
+        <!-- end button submit -->
+        </form>
+        <!-- end form -->
+        <!-- start button -->
+         <a href="courses.html" target="_blank" style="text-decoration: none;">
+            <button style="padding: 10px 20px; font-size: 13px; margin-left: 45%; position: relative; bottom: 290px;"> Continue ➜ </button>
+        </a>
+        <!-- end button -->
+
+         <footer style="margin-top: 100px; margin-left: 100px;">
+    <h3>تواصل معنا</h3>
+
+    <p>📧 Email: info@programmingacademy.com</p>
+    <p>📞 Phone: +20 100 123 4567</p>
+    <p>📍 Location: Cairo, Egypt</p>
+
+    <p>
+        🌐
+        <a href="#">Facebook</a> |
+        <a href="#">LinkedIn</a> |
+        <a href="#">Instagram</a>
+    </p>
+
+    <p>© 2026 Programming Academy. All Rights Reserved.</p>
+</footer>
+        <footer>
+            <h5  style="position: relative; left: 600px; bottom:30px;">&copy;  2026 Mohamed Reda, All Rights Reserved.</h5>
+        </footer>
+
+    
+    
+</body>
+</html>

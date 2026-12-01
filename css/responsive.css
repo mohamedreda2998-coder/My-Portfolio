@@ -1,0 +1,692 @@
+/* Large desktop */
+@media (min-width: 1440px) {
+  :root {
+    --container-width: 1360px;
+  }
+
+  .grid-desktop-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid-desktop-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .asymmetrical-wide {
+    grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+  }
+}
+
+/* Standard desktop */
+@media (max-width: 1439px) {
+  .grid-desktop-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-desktop-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .asymmetrical-wide {
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  }
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  :root {
+    --space-xl: 2rem;
+    --space-section: clamp(4rem, 10vw, 6.5rem);
+  }
+
+  .container {
+    width: min(calc(100% - (2 * var(--space-xl))), var(--container-width));
+  }
+
+  .grid-tablet-2,
+  .grid-desktop-2,
+  .asymmetrical-wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-desktop-3,
+  .grid-desktop-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-card-featured {
+    grid-row: auto;
+  }
+
+  .project-card-wide {
+    margin-top: 0;
+  }
+
+  .project-thumbnail-grid {
+    grid-template-columns: repeat(2, 260px);
+  }
+
+  .text-large {
+    font-size: var(--text-base);
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  :root {
+    --text-3xl: clamp(1.75rem, 9vw, 2.5rem);
+    --text-hero: clamp(3rem, 14vw, 5.25rem);
+    --space-lg: 1.25rem;
+    --space-xl: 1.75rem;
+    --space-section: clamp(3.5rem, 16vw, 5.5rem);
+  }
+
+  body {
+    font-size: 0.9375rem;
+  }
+
+  .container {
+    width: calc(100% - (2 * var(--space-lg)));
+  }
+
+  .grid,
+  .grid-tablet-2,
+  .grid-desktop-2,
+  .grid-desktop-3,
+  .grid-desktop-4,
+  .asymmetrical-wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .flex {
+    flex-wrap: wrap;
+  }
+
+  .mobile-column {
+    flex-direction: column;
+  }
+
+  .button,
+  .btn {
+    max-width: 100%;
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    max-width: 100%;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 479px) {
+  :root {
+    --space-lg: 1rem;
+    --text-hero: clamp(2.75rem, 15vw, 4rem);
+  }
+
+  .container {
+    width: calc(100% - (2 * var(--space-md)));
+  }
+
+  .button,
+  .btn {
+    width: 100%;
+  }
+
+  .flex {
+    gap: var(--space-md);
+  }
+
+  .text-label,
+  .eyebrow,
+  .meta {
+    letter-spacing: 0.09em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Core section layouts */
+@media (max-width: 1023px) {
+  .nav-menu {
+    gap: var(--space-md);
+  }
+
+  .hero-layout {
+    grid-template-columns: minmax(0, 1fr) 320px;
+  }
+
+  .hero h1 {
+    text-wrap: balance;
+  }
+
+  .hero-panel {
+    padding: var(--space-lg);
+  }
+
+  .about-layout {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+
+
+  .expertise-heading {
+    grid-template-columns: 1fr 0.5fr;
+  }
+
+  .skill-category {
+    min-height: 420px;
+  }
+
+  .journey-layout {
+    grid-template-columns: 0.45fr 1.55fr;
+  }
+
+}
+
+@media (max-width: 1280px) {
+  .hero-network {
+    right: -12%;
+    width: min(60vw, 760px);
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 1099px) {
+  .hero-network {
+    right: -28%;
+    width: min(72vw, 700px);
+    opacity: 0.24;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-network {
+    display: none;
+  }
+}
+
+@media (min-width: 1341px) {
+  .about-heading-column,
+  .journey-heading-column {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .about-heading h2 {
+    max-width: 8.1ch;
+  }
+
+  .about-scroll-rail,
+  .journey-scroll-rail {
+    justify-self: center;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 1340px) {
+  .about-scroll-rail,
+  .journey-scroll-rail {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .site-header {
+    position: fixed;
+    padding-block: var(--space-md);
+  }
+
+  .navbar {
+    min-height: 44px;
+  }
+
+  .nav-toggle-label {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    color: inherit;
+    border: var(--border-thin) solid currentColor;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .nav-toggle-label > span:last-child,
+  .nav-toggle-label > span:last-child::before,
+  .nav-toggle-label > span:last-child::after {
+    display: block;
+    width: 18px;
+    height: 1px;
+    background: currentColor;
+  }
+
+  .nav-toggle-label > span:last-child {
+    position: relative;
+  }
+
+  .nav-toggle-label > span:last-child::before,
+  .nav-toggle-label > span:last-child::after {
+    content: "";
+    position: absolute;
+    left: 0;
+  }
+
+  .nav-toggle-label > span:last-child::before {
+    top: -6px;
+  }
+
+  .nav-toggle-label > span:last-child::after {
+    top: 6px;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: calc(100% + var(--space-sm));
+    right: var(--space-lg);
+    left: var(--space-lg);
+    display: grid;
+    gap: 0;
+    padding: var(--space-sm);
+    visibility: hidden;
+    color: var(--soft-ivory);
+    background: rgb(16 19 33 / 96%);
+    border: var(--border-thin) solid var(--color-border-inverse);
+    border-radius: var(--radius-md);
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity var(--transition-base), transform var(--transition-base), visibility var(--transition-base);
+  }
+
+  .nav-menu .nav-link {
+    display: block;
+    padding: var(--space-sm) var(--space-md);
+    color: inherit;
+  }
+
+  .nav-menu .nav-link:hover,
+  .nav-menu .nav-link:focus-visible {
+    color: var(--soft-ivory);
+  }
+
+  .nav-menu .nav-link::after {
+    display: none;
+  }
+
+  .nav-toggle:checked ~ .nav-menu {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .nav-toggle:focus-visible + .nav-toggle-label {
+    outline: var(--border-medium) solid var(--bright-cyan);
+    outline-offset: 4px;
+  }
+
+  .nav-toggle:checked + .nav-toggle-label > span:last-child {
+    background: transparent;
+  }
+
+  .nav-toggle:checked + .nav-toggle-label > span:last-child::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+
+  .nav-toggle:checked + .nav-toggle-label > span:last-child::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  .hero {
+    min-height: 860px;
+  }
+
+  .hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    min-height: 860px;
+    padding-top: 8.5rem;
+    padding-bottom: var(--space-xl);
+  }
+
+  .hero h1 {
+    max-width: 9ch;
+  }
+
+  .hero-description {
+    max-width: 500px;
+  }
+
+  .hero-panel {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    width: min(100%, 500px);
+    margin-top: var(--space-xl);
+    margin-right: 0;
+    padding: var(--space-md);
+  }
+
+  .hero-profile {
+    grid-row: 1 / span 4;
+    height: 300px;
+    margin: 0;
+    width: 180px;
+  }
+
+  .hero-profile img {
+    object-position: center top;
+  }
+
+  .hero-panel > .meta,
+  .hero-panel .focus-line {
+    margin-left: var(--space-md);
+  }
+
+  .hero-orbit {
+    top: 42%;
+    right: -36%;
+    width: 430px;
+    animation: none;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+  }
+
+  .about-layout,
+  .expertise-heading,
+  .journey-layout,
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-heading,
+  .journey-heading {
+    position: static;
+  }
+
+  .about-copy {
+    padding-top: 0;
+  }
+
+  .expertise-heading {
+    margin-bottom: var(--space-xl);
+  }
+
+  .expertise-heading .heading-note {
+    justify-self: start;
+  }
+
+  .skill-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .skill-category {
+    min-height: auto;
+    border-right: 0;
+    border-bottom: var(--border-thin) solid var(--color-border-inverse);
+  }
+
+  .skill-category:last-child {
+    border-bottom: 0;
+  }
+
+  .skill-category header {
+    min-height: 160px;
+  }
+
+  .projects-heading {
+    align-items: start;
+  }
+
+  .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-thumbnail-grid {
+    grid-template-columns: min(260px, 100%);
+  }
+
+  .project-card-featured,
+  .project-card-wide,
+  .project-card-compact {
+    grid-row: auto;
+  }
+
+  .project-card-wide,
+  .project-card-compact {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .project-card:hover,
+  .project-card:focus-within {
+    transform: none;
+  }
+
+  .timeline-entry {
+    grid-template-columns: 120px 1fr;
+  }
+
+  .footer-layout {
+    grid-template-columns: 1fr auto;
+  }
+
+  .footer-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .footer-layout > p {
+    grid-column: 1;
+  }
+
+  .back-to-top {
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 479px) {
+  .nav-menu {
+    right: var(--space-md);
+    left: var(--space-md);
+  }
+
+  .hero-panel {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .hero-profile {
+    width: 100%;
+    height: 360px;
+  }
+
+  .hero-panel > .meta,
+  .hero-panel .focus-line {
+    margin-left: 0;
+  }
+
+  .hero-actions {
+    display: grid;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .availability {
+    max-width: 230px;
+  }
+
+  .about-facts div,
+  .timeline-entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .timeline-entry {
+    gap: var(--space-md);
+  }
+
+  .timeline-marker {
+    display: none;
+  }
+
+  .projects-heading {
+    display: grid;
+    gap: var(--space-md);
+  }
+
+  .project-heading {
+    align-items: flex-start;
+  }
+
+  .project-links,
+  .footer-links {
+    flex-wrap: wrap;
+  }
+
+  .contact-panel {
+    padding: var(--space-lg);
+  }
+
+  .footer-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-links,
+  .footer-layout > p,
+  .back-to-top {
+    grid-column: 1;
+  }
+
+  .footer-links {
+    grid-row: 2;
+  }
+
+  .back-to-top {
+    grid-row: 3;
+  }
+
+  .footer-layout > p {
+    grid-row: 4;
+  }
+}
+
+@media (min-width: 1183px) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(-n + 10):not(:nth-child(4n))::after,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(-n + 3)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(n + 5):nth-child(-n + 7)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(10)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::before {
+    display: block;
+  }
+}
+
+@media (min-width: 1023.01px) and (max-width: 1182.99px) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(-n + 10):not(:nth-child(3n))::after,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(-n + 2)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(6)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(8)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(4)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(7)::before,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(8)::before {
+    display: block;
+  }
+}
+
+@media (min-width: 767.01px) and (max-width: 1023px) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(-n + 9):nth-child(2n + 1)::after,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::after,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(3)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(7)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(3)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(7)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::before,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::before,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(3)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(7)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::before {
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(-n + 10)::before,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(-n + 3)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(n + 5):nth-child(-n + 10)::before {
+    display: block;
+  }
+}
+
+@media (min-width: 1183px) and (prefers-reduced-motion: no-preference) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::after,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::after {
+    animation: thumbnail-packet-horizontal 4.8s linear infinite;
+  }
+}
+
+@media (min-width: 1023.01px) and (max-width: 1182.99px) and (prefers-reduced-motion: no-preference) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(4)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(7)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(10)::after,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(8)::after {
+    animation: thumbnail-packet-horizontal 4.8s linear infinite;
+  }
+}
+
+@media (min-width: 767.01px) and (max-width: 1023px) and (prefers-reduced-motion: no-preference) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::after,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::after,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::after,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::after {
+    animation: thumbnail-packet-horizontal 4.8s linear infinite;
+  }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::before,
+  #f-all:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(9)::before,
+  #f-html:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(1)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(5)::before,
+  #f-css:checked ~ .project-thumbnail-grid > .project-thumbnail:nth-child(8)::before {
+    animation: thumbnail-packet-vertical 4.8s linear infinite;
+  }
+}

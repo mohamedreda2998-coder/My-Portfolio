@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracks</title>
+</head>
+<body>
+    <!-- start header -->
+    <header  style="background-color: #7a3ef3; padding-left: 600px; padding-top: 50px ;color: white; height: 200px;">
+        <h1>Choose <span style="color: #2e1853d8;">Your</span> Track </h1>
+        <h3>Learn to <span style="color: #2e1853d8;">code</span>  and build your future</h3>
+    </header>
+    <!-- end header -->
+
+    <main>
+        <!-- start form -->
+        <form action="tracks_form.php" method="post">
+
+            <!-- start tracks -->
+         <div style="position: relative; left: 350px; top:100px;"> 
+        <label for="track" style="font-size: 23px;">Select a Track:</label> <br>
+        <h3>
+        <input type="radio" id="track" name="track" value="front"> Front-End Development <br>
+        <input type="radio" id="track" name="track" value="back"> Back-End Development <br>
+        <input type="radio" id="track" name="track" value="UI/UX"> UI/UX Design <br>
+        <input type="radio" id="track" name="track" value="mobile"> Mobile Development <br>
+        <input type="radio" id="track" name="track" value="data"> Data Science <br>
+        </h3>
+        </div> 
+        <!-- end tracks -->
+        <br> 
+        <!-- start courses -->
+        <div style="position: relative; left: 900px; bottom:100px;">
+        <label for="course" style="font-size: 23px;">Choose your courses (You can select multiple):</label> <br>
+        <h3>
+        <input type="checkbox" id="course" name="course" value="HTML"> HTML <br>
+        <input type="checkbox" id="course" name="course" value="CSS"> CSS <br>
+        <input type="checkbox" id="course" name="course" value="JavaScript"> JavaScript <br>
+        <input type="checkbox" id="course" name="course" value="React"> React <br>
+        <input type="checkbox" id="course" name="course" value="Node.js"> Node.js <br>
+        <input type="checkbox" id="course" name="course" value="Python"> Python <br>
+        <input type="checkbox" id="course" name="course" value="C++"> C++ <br>  
+        </h3> 
+        </div>
+        <!-- end courses -->
+        
+        <br>
+        <!-- start time -->
+        <div style="position: relative; left: 340px; bottom:80px;">
+        <label for="time" style="font-size: 23px;">Choose your preferred study time: </label>
+         <select id="time" name="time">
+            <option value="select time ">Select your time </option>
+            <option value="morning">Morning</option>
+            <option value="afternoon">Afternoon</option>
+            <option value="evening">Evening</option>
+         </select>
+        </div>
+        <!-- end time -->
+         <br>
+         <!-- start study -->
+        <div style="position: relative; left: 900px; bottom:130px;">
+        <label for="location" style="font-size: 23px;">How do you prefer to study?</label> <br>
+        <h3>
+        <input type="radio" id="location" name="location" value="online"> Online
+        <input type="radio" id="location" name="location" value="on-site"> On-Site
+        </h3>
+        </div>
+        <!-- end study -->
+         <br>
+         <!-- start question -->
+        <div style="position: relative; left: 630px; bottom:100px;">
+        <label for="comments" style="font-size: 23px;">Why did you choose this track?</label> <br>
+        <h3>
+        <textarea id="comments" name="comments" placeholder="Tell us about your interests and goals..." rows="5px" cols="30px"></textarea> 
+        </h3>
+        </div>
+        <!-- end question -->
+        <br>
+        
+        <!-- start submit & reset button -->
+        <input type="submit" value="Submit Application" style="margin-left: 700px; padding: 10px 20px; background-color: #754bb9; color: white ;border-radius: 5px; position: relative; bottom: 42px; right:140px ">
+        <input type="reset" value="Reset Form" style="margin-left: 530px; position: relative; left:280px; bottom:80px  ;padding: 10px 20px; background-color: #754bb9; color: white  ;border-radius: 5px;">
+        <!-- end submit & reser button -->
+        </form>
+        
+        <footer>
+                <h5 style="background-color:  #7a3ef3; color: white; padding: 8px 8px; padding-left: 42%;">&copy;  2026 Mohamed Reda, All Rights Reserved.</h5>
+        </footer>
+
+    </main>
+    
+</body>
+</html>

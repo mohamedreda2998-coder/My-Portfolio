@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Academy</title>
+</head>
+<body>
+
+    <!-- start header & nav -->
+    <header style="background-color: #7a3ef3; padding: 30px; color: white; height: 200px;">
+        <h1 style="padding-left: 100px;">Programming <span style="color: #2e1853d8;">Academy</span></h1>
+        <h4 style="padding-left: 130px;">Learn to <span style="color: #341c5adc">code</span> and build your future</h4>
+
+        <nav  style="background-color: #5a18c3; padding: 20px; display: flex; justify-content: center;  border: 3px solid #c1bccb; border-radius: 5px; font-size: 18px;">
+            <a href="#" target="_blank" style="color: white; text-decoration: none; margin-left: 50px;">Home</a>
+            <a href="#" target="_blank" style="color: white; text-decoration: none; margin-left: 300px;">Courses</a>
+            <a href="#" target="_blank" style="color: white; text-decoration: none; margin-left: 320px;">About</a>
+            <a href="#" target="_blank" style="color: white; text-decoration: none; margin-left: 350px;">Contact</a>
+        </nav>
+    </header>
+    <!-- end header & nav -->
+
+    <!-- start main -->
+    <main>
+        <img src="student.png" alt="student" width="250px" height="300px" style="margin-left: 200px; padding-top: 150px;">
+         <h2 style="position: relative; left: 45%; bottom: 350px; font-size: 30px; color:#5a18c3; text-decoration: underline;">Student Registration</h2>
+         <p style="position: relative; left: 44%; bottom: 340px; font-size: 15px; color:#5a18c3;">please fill in your information to create your account</p>
+
+         <!-- start form -->
+        <form action="signup_form.php" method="post" class="personal information">
+
+            <h2  style="color: #5a18c3; margin-left: 44%; position: relative; bottom: 100px ;font-size: 35px; text-decoration: underline;">Personal Information</h2>
+            <br>
+        <div class="father" style="position: relative; bottom: 80px;">
+             
+             <!-- start name    -->
+            <div style="margin-left: 280px; font-size: 22px;">
+                <label for="name">Full Name:</label> 
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+            <!-- end name -->
+            <br>
+            <!-- start birth -->
+            <div style="position: relative; left: 70%; bottom: 50px; font-size: 22px;">
+                <label for="birth">Date Of Birth:</label>
+                <input type="date" id="birth" name="birth" required>
+            </div>
+            <!-- end birth -->
+            <br>
+            <!-- start phone -->
+            <div style="margin-left: 280px; font-size: 22px;">
+                <label for="phone number">Phone Number:</label>
+                <input type="tel" id="phone number" name="phone number" required placeholder="enter your phone number">
+            </div>
+            <!-- end phone -->
+            <br>
+            <!-- start email -->
+            <div style="position: relative; left: 70%; bottom: 50px; font-size: 22px;">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="example@gemail.com">
+            </div>
+            <!-- end email -->
+            <br>
+            <!-- start pass -->
+            <div style="margin-left: 280px; font-size: 22px;" >
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required placeholder="enter your password">
+            </div>
+            <!-- end pass -->
+            <br>
+            <!-- start confirm -->
+            <div style="position: relative; left: 70%; bottom: 50px; font-size: 22px;">
+                <label for="confirm password">Confirm Password:</label>
+                <input type="password" id="confirm password" name="confirm password" required placeholder="confirm your password">
+            </div>
+            <!-- end confirm -->
+            <br>
+            <!-- start country -->
+            <div style="margin-left: 280px; font-size: 22px;">
+                <label for="country">Country:</label>
+                <select id="country" name="country" required>
+                 <option value="select your country">Select your country</option>
+                    <option value="Egy">Egypt</option>
+                    <option value="KSA">Saudi Arabia</option>
+                    <option value="USA">United States</option>
+                    <option value="Canada">Canada</option>
+                    <option value="UK">United Kingdom</option>
+                </select>
+            </div>
+            <!-- end country -->
+            <br>
+            <!-- start type -->
+            <div style="position: relative; left: 70%; bottom: 50px; font-size: 22px;">
+                <label for="type"> Type: </label>
+                <label for="male" style="margin-left: 20px;"> Male </label>
+                <input type="radio" id="male" name="gender" required>
+                <label for="female" style="margin-left: 20px;">Female</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+            </div>
+            <!-- end type -->
+            <br>
+            <!-- start level -->
+            <div style="margin-left: 280px; font-size: 22px;">
+                <label for="level">Current Level in Programming:</label>
+                <select id="level" name="level" required>
+                 <option value="select your level">Select your level</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+            </div>
+            <!-- end level -->
+            <br>
+            <!-- start question -->
+            <div style="position: relative; left: 70%; bottom: 50px; font-size: 22px;"> 
+                <label for="academy">How did you hear about us?</label>
+                <select id="academy" name="academy" required>
+                 <option value="select your source">Select your source</option>
+                    <option value="social media">Social Media</option>
+                    <option value="friend">Friend</option>
+                    <option value="advertisement">Advertisement</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>    
+            <!-- end question -->
+            <br>
+            <!-- start terms -->
+            <div style="margin-left: 650px; font-size: 22px;">
+                <label for="terms">I agree to the terms and conditions</label>
+                <input type="checkbox" id="terms" name="terms" required>
+            </div>    
+            <!-- end terms -->
+            <br>
+
+        </div>
+        <input type="submit" value="submit personal information"   style="text-decoration: none; color: white; border: 3px solid  #9f8ec3; background-color: #7a3ef3; border-radius: 5px; padding: 8px 8px; margin-left: 730px; position: relative; bottom: 50px;">
+        <a href="tracks.html" target="_blank" style="text-decoration: none; color: white; border: 3px solid  #9f8ec3; background-color: #7a3ef3; border-radius: 5px; padding: 8px 8px; margin-left: 770px; position: relative; bottom: 30px; " > Continue ➜ </a>
+        </form>
+        <!-- end form -->
+
+          <footer>
+                <h5 style="background-color:  #7a3ef3; color: white; padding: 8px 8px; padding-left: 42%;">&copy;  2026 Mohamed Reda, All Rights Reserved.</h5>
+            </footer>
+    </main>
+    
+</body>
+</html>

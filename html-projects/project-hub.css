@@ -1,0 +1,117 @@
+.project-hub {
+  min-height: 100vh;
+  padding-block: var(--space-section);
+  background: var(--soft-ivory);
+}
+
+.project-hub-container {
+  width: min(calc(100% - (2 * var(--space-xl))), var(--container-width));
+  margin-inline: auto;
+}
+
+.project-hub-back {
+  display: inline-block;
+  margin-bottom: var(--space-2xl);
+  color: var(--midnight-navy);
+  text-decoration: none;
+}
+
+.project-hub-back:hover,
+.project-hub-back:focus-visible {
+  color: var(--electric-violet);
+}
+
+.project-hub-heading {
+  margin-bottom: var(--space-2xl);
+}
+
+.project-hub-heading h1 {
+  margin-bottom: var(--space-sm);
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  line-height: 1;
+}
+
+.project-hub-heading > p:last-child {
+  color: var(--color-text-secondary);
+}
+
+.project-hub-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-xl);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-hub-card {
+  min-height: 100%;
+  padding: var(--space-lg);
+  background: var(--color-surface);
+  border-top: var(--border-thin) solid var(--color-border-strong);
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.project-hub-card:hover {
+  border-top-color: var(--electric-violet);
+  transform: translateY(-4px);
+}
+
+.project-hub-number {
+  margin-bottom: var(--space-md);
+  color: var(--electric-violet);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-hub-preview {
+  overflow: hidden;
+  margin: 0 0 var(--space-md);
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.project-hub-preview img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.project-hub-card h2 {
+  margin-bottom: var(--space-sm);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+}
+
+.project-hub-card > p:not(.project-hub-number) {
+  margin-bottom: var(--space-lg);
+  color: var(--color-text-secondary);
+}
+
+.project-hub-card > a {
+  display: inline-flex;
+  gap: var(--space-sm);
+  color: var(--midnight-navy);
+  font-weight: 700;
+  text-decoration-color: var(--bright-cyan);
+  text-underline-offset: 0.3em;
+}
+
+.project-hub-card > a:hover,
+.project-hub-card > a:focus-visible {
+  color: var(--electric-violet);
+}
+
+@media (max-width: 767px) {
+  .project-hub-container {
+    width: calc(100% - (2 * var(--space-lg)));
+  }
+
+  .project-hub-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

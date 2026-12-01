@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+</head>
+<body>
+    <h1 style="margin-left: 40%;">Details of Enroll</h1><br>
+    <!-- start form -->
+    <form action="checkout.php" method="post">
+
+        <!-- start name -->
+        <div class="name" style="margin-left: 400px;">
+        <label for="name"><h3>Full Name</h3></label>
+        <input type="text" id="name" name="username" placeholder="Enter your name">
+        </div>
+         <!-- end name -->
+
+        <!-- start email -->
+        <div class="email" style="margin-left: 400px; margin-top: 20px;">
+        <label for="email"><h3>Email</h3></label>
+        <input type="email" id="email" name="Email" placeholder="example@gmail.com">
+        </div>
+        <!-- end email -->
+
+        <!-- start card -->
+        <div class="card" style="position: relative; left: 870px; bottom:165px;">
+        <label for="number"> <h3>Number of Card</h3></label>
+        <input type="tel" id="number" name="number of card" placeholder="xxxx xxxx xxxx xxxx">
+        </div>
+        <!-- end card -->
+
+        <!-- start date -->
+        <div class="date" style="position: relative; left: 870px; bottom: 150px;">
+        <label for="date"> <h3>Date of end </h3></label>
+        <input type="date" id="date" name="Date of end" placeholder="MM / YY">
+        </div>
+        <!-- end date -->
+
+        <!-- start courses -->
+        <div class="course" style="position: relative; left: 400px; bottom: 135px;">
+        <label for="choose"><h3>choose your course</h3></label>
+        <select id="choose" name="course">
+            <option value="select your course">select your course</option>
+            <option value="HTML&CSS">HTML & CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option Value="UI/UX">UI / UX</option>
+            <option value="Paython">Paython Basices</option>
+            <option value="Paython">Basice</option>
+            <option value="Paython">Intermediate</option>
+            <option value="Paython">Professional</option>
+        </select>
+        </div>
+        <!-- end courses -->
+
+        <!-- start password -->
+        <div class="pass" style="position: relative; left: 870px; bottom: 220px;">
+        <label for="pass"> <h3>password</h3></label>
+        <input type="password" id="pass" name="password" placeholder="xxxx">
+        </div>
+        <!-- end password -->
+
+        <!-- start buttons -->
+        <div class="buttons" style="position: relative; left: 200px; bottom: 140px;">
+            <a href="confirmation-pages/h&c.html" target="_blank" style="text-decoration: none;">
+        <input type="submit" value="Enroll Now-HTML&CSS" style="padding: 8px 10px; margin-left: 15px;">
+        </a>
+            <a href="confirmation-pages/js.html" target="_blank" style="text-decoration: none;">
+        <input type="submit" value="Enroll Now-JavaScript" style="padding: 8px 10px; margin-left: 15px;">  
+            </a>
+            <a href="confirmation-pages/design.html" target="_blank" style="text-decoration: none;">
+        <input type="submit" value="Enroll Now-UI/UX" style="padding: 8px 10px; margin-left: 15px;">
+            </a>
+            <a href="confirmation-pages/paython.html" target="_blank" style="text-decoration: none;">
+        <input type="submit" value="Enroll Now-Paython" style="padding: 8px 10px; margin-left: 15px;">
+            </a>
+        </div>
+
+        <div style="position: relative; left: 870px; bottom: 175px;">
+            <a href="confirmation-pages/basice.html" target="_blank" style="text-decoration: none;">
+            <input type="submit" value="Enroll Now-Basice" style="padding: 8px 10px; margin-left: 15px;">
+            </a>
+            <a href="confirmation-pages/intermediate.html" target="_blank" style="text-decoration: none;">
+            <input type="submit" value="Enroll Now-Intermediate" style="padding: 8px 10px; margin-left: 15px;"> 
+            </a>
+            <a href="confirmation-pages/professional.html" target="_blank" style="text-decoration: none;">
+            <input type="submit" value="Enroll Now-Professional" style="padding: 8px 10px; margin-left: 15px;">
+        </div>
+         <!-- end buttons -->
+    </form>
+    <!-- end form -->
+
+    <!-- start confirmation page -->
+     <a href="confirmation-pages/h&c.html" target="_blank" style="text-decoration: none; position: relative; right: 225px; bottom: 100px;">
+            <button style="padding: 10px 30px; font-size: 13px; margin-left: 31%; position: relative; bottom: 50px;"> Finish  </button>
+        </a>
+        <a href="confirmation-pages/js.html" target="_blank" style="text-decoration: none; position: relative; right: 225px; bottom: 100px;">
+            <button style="padding: 10px 30px; font-size: 13px; margin-left: 80px; position: relative; bottom: 50px;"> Finish  </button>
+        </a>
+        <a href="confirmation-pages/design.html" target="_blank" style="text-decoration: none; position: relative; right: 225px; bottom: 100px;">
+            <button style="padding: 10px 20px; font-size: 13px; margin-left: 65px; position: relative; bottom: 50px;"> Finish  </button>
+        </a>
+        <a href="confirmation-pages/paython.html" target="_blank" style="text-decoration: none; position: relative; right: 225px; bottom: 100px;">
+         <button style="padding: 10px 30px; font-size: 13px; margin-left: 65px; position: relative; bottom: 50px;"> Finish </button>
+        </a>
+        <a href="confirmation-pages/basice.html" target="_blank" style="text-decoration: none; position: relative; right: 225px; bottom: 100px;">
+            <button style="padding: 10px 30px; font-size: 13px; margin-left: 70px; position: relative; bottom: 50px;"> Finish  </button>
+        </a>
+        <a href="confirmation-pages/intermediate.html" target="_blank" style="text-decoration: none; position: relative; right: 225px; bottom: 100px;">
+            <button style="padding: 10px 30px; font-size: 13px; margin-left: 70px; position: relative; bottom: 50px;"> Finish </button>
+        </a>
+        <a href="confirmation-pages/professional.html" target="_blank" style="text-decoration: none; position: relative; right: 225px; bottom: 100px;">
+            <button style="padding: 10px 30px; font-size: 13px; margin-left: 99%; position: relative; bottom: 90px;"> Finish  </button>
+        </a>
+    <!-- end confirmation -->
+      <footer style="margin-top: 100px; margin-left: 100px;">
+    <h3>تواصل معنا</h3>
+
+    <p>📧 Email: info@programmingacademy.com</p>
+    <p>📞 Phone: +20 100 123 4567</p>
+    <p>📍 Location: Cairo, Egypt</p>
+
+    <p>
+        🌐
+        <a href="#">Facebook</a> |
+        <a href="#">LinkedIn</a> |
+        <a href="#">Instagram</a>
+    </p>
+
+    <p>© 2026 Programming Academy. All Rights Reserved.</p>
+</footer>
+    <footer>
+        <h5 style="margin-left: 40%;">&copy;  2026 Mohamed Reda, All Rights Reserved.</h5>
+    </footer>
+    
+</body>
+</html>

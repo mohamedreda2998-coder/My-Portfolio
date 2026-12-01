@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#101321"/>
+  <rect x="75" y="70" width="1050" height="620" rx="12" fill="#f4f3ef"/>
+  <rect x="75" y="70" width="1050" height="56" rx="12" fill="#a7a8b5"/>
+  <circle cx="115" cy="98" r="7" fill="#7778f8"/>
+  <circle cx="142" cy="98" r="7" fill="#35c9d8"/>
+  <rect x="125" y="200" width="600" height="40" rx="20" fill="#101321"/>
+  <rect x="125" y="260" width="430" height="22" rx="11" fill="#7778f8"/>
+  <rect x="125" y="310" width="520" height="16" rx="8" fill="#a7a8b5"/>
+  <rect x="125" y="356" width="760" height="220" rx="8" fill="#171b2d"/>
+  <circle cx="865" cy="430" r="150" fill="#7778f8" opacity=".9"/>
+  <circle cx="865" cy="430" r="92" fill="#35c9d8" opacity=".75"/>
+  <text x="125" y="650" fill="#626579" font-family="sans-serif" font-size="24">PORTFOLIO PREVIEW PLACEHOLDER</text>
+</svg>
